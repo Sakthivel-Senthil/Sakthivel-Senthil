@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Sakthivel S</h1>
-<div align="center"> <img src="https://github.com/Sakthivel-Senthil/Sakthivel-Senthil/assets/139112595/2508304d-8148-4f17-aa0b-475448a7a515"> </div>
+<div align="center"> <img src="[https://github.com/Sakthivel-Senthil/Sakthivel-Senthil/assets/139112595/2508304d-8148-4f17-aa0b-475448a7a515](https://media.licdn.com/dms/image/v2/D4D16AQHc2V3lKk7gCg/profile-displaybackgroundimage-shrink_200_800/B4DaKo9ug_J8AQ-/0/1798131083580?e=1799884800&v=beta&t=q8WZssDNCAv3M85dzUh1sAL_5c20nvKqaOGoaBzihHA)"> </div>
 <h3 align="center">Banking & Finance Operations Professional | M.Sc. Computer Science | 1 Year Experience</h3>
 <img align="right" alt="Working" width="400" src="https://cdn.dribbble.com/users/461802/screenshots/4753031/designergif.gif">
 
