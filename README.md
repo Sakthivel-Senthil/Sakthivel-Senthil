@@ -7,13 +7,15 @@
 
 - 🏦 Experienced in **Accounts Receivable & Online Banking**
 
-- 🤝 I’m looking for **Banking, Finance, Back Office Operations & Business Support** roles
+- 🤝 I’m looking for **Banking, Finance, Back Office Operations & Business Support** 
 
 - 👨‍💻 My portfolio: [sakthiportfolio-3pml.vercel.app](https://sakthiportfolio-3pml.vercel.app/)
 
 - 📄 My resume: [View resume](https://sakthiportfolio-3pml.vercel.app/S%20SAKTHIVEL.pdf)
 
-- 💬 Ask me about **Receipt Processing, Cash Reversal, RTGS Reversal-Re punch, MIS Maintaining, Cheque Processing & Cheque Bouncing, Bank Reconciliation & MS Excel, Core NX**
+- 💬 Ask me about **Receipt Processing, Cash Reversal, RTGS Reversal-Re punch, MIS Maintaining**
+
+- **Cheque Processing & Cheque Bouncing, Bank Reconciliation & MS Excel, Core NX**
 
 - 📫 How to reach me: **sakthiv0103@gmail.com**
 
