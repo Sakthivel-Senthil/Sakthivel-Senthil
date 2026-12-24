@@ -13,7 +13,7 @@
 
 - 📄 My resume: [View resume](https://sakthiportfolio-3pml.vercel.app/S%20SAKTHIVEL.pdf)
 
-- 💬 Ask me about **Receipt Processing, Bank Reconciliation & MS Excel**
+- 💬 Ask me about **Receipt Processing, Cash Reversal, RTGS Reversal-Re punch, MIS Maintaining, Cheque Processing & Cheque Bouncing, Bank Reconciliation & MS Excel, Core NX**
 
 - 📫 How to reach me: **sakthiv0103@gmail.com**
 
@@ -45,6 +45,10 @@
 **Banking Operations**
 
 ![Accounts Receivable](https://img.shields.io/badge/Accounts_Receivable-0e75b6?style=for-the-badge)
+![Cash Process](https://img.shields.io/badge/Cash_Process-0e75b6?style=for-the-badge)
+![Cheque Process](https://img.shields.io/badge/Cheque_Process-0e75b6?style=for-the-badge)
+![Cheque Bounce](https://img.shields.io/badge/Cheque_Bounce-0e75b6?style=for-the-badge)
+![RTGS Reversal & Re-punch](https://img.shields.io/badge/RTGS_Reversal_%26_Re--punch-0e75b6?style=for-the-badge)
 ![Bank Reconciliation](https://img.shields.io/badge/Bank_Reconciliation-0e75b6?style=for-the-badge)
 ![Payment Processing](https://img.shields.io/badge/Payment_Processing-0e75b6?style=for-the-badge)
 ![Data Verification](https://img.shields.io/badge/Data_Verification-0e75b6?style=for-the-badge)
@@ -57,6 +61,7 @@
 ![Core NX](https://img.shields.io/badge/Core_NX-C8102E?style=for-the-badge)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge)
 ![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge)
+![MS SQL](https://img.shields.io/badge/MS_SQL-CC2927?style=for-the-badge)
 
 **Strengths**
 
